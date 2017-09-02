@@ -4,7 +4,7 @@
 
 - [Display the jHtmlArea Editor](wiki/Display-the-jHtmlArea-Editor)
 
-- Configure Toolbar Buttons
+- [Configure Toolbar Buttons](wiki/Configure-jHtmlArea-Toolbar-Buttons)
 
 ## Intermediate
 
@@ -19,4 +19,3 @@
 - Modify Editor Programmatically using JavaScript
 
 - Add Custom Toolbar Button
-
