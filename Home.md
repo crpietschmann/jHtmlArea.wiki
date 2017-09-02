@@ -16,6 +16,6 @@
 
 ## Advanced
 
-- Modify Editor Programmatically using JavaScript
+- [Modify Editor Programmatically using JavaScript](wiki/Modify-jHtmlArea-Editor-Programatically-using-JavaScript---jQuery)
 
 - Add Custom Toolbar Button
