@@ -10,7 +10,7 @@
 
 - [Localize the Editor](wiki/Localize-the-jHtmlArea-Editor)
 
-- Specify Custom CSS for Editor
+- [Specify Custom CSS for Editor](wiki/Specify-Custom-CSS-for-Editor)
 
 - Editor "Load" Event Callback
 
