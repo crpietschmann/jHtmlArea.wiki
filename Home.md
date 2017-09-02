@@ -12,7 +12,7 @@
 
 - [Specify Custom CSS for Editor](wiki/Specify-Custom-CSS-for-Editor)
 
-- Editor "Load" Event Callback
+- [Editor "Load" Event Callback](wiki/jHtmlArea-Editor-%22Load%22-Event-Callback)
 
 ## Advanced
 
