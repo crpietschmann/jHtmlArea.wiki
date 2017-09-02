@@ -8,7 +8,7 @@
 
 ## Intermediate
 
-- Localize the Editor
+- [Localize the Editor](wiki/Localize-the-jHtmlArea-Editor)
 
 - Specify Custom CSS for Editor
 
