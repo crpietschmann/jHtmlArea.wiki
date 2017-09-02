@@ -2,7 +2,7 @@
 
 ## Beginner
 
-- Display the jHtmlArea Editor
+- [Display the jHtmlArea Editor](wiki/Display-the-jHtmlArea-Editor)
 
 - Configure Toolbar Buttons
 
@@ -19,5 +19,4 @@
 - Modify Editor Programmatically using JavaScript
 
 - Add Custom Toolbar Button
-
 
