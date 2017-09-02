@@ -18,4 +18,4 @@
 
 - [Modify Editor Programmatically using JavaScript](wiki/Modify-jHtmlArea-Editor-Programatically-using-JavaScript---jQuery)
 
-- Add Custom Toolbar Button
+- [Add Custom Toolbar Button](wiki/Add-Custom-jHtmlArea-Toolbar-Button)
