@@ -17,13 +17,13 @@ To use jHtmlArea, all you need to do is place a stander HTML <textarea> on the p
 **Step 3:** Add a reference to the jHtmlArea CSS file to your page
 
 ```
-<link rel="Stylesheet" type="text/css" href="style/jHtmlArea.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/crpietschmann/jHtmlArea@v1.0.1/dist/css/jHtmlArea.css">
 ```
 
 **Step 4:** Add a reference to the jHtmlArea library to your page
 
 ```
-<script type="text/javascript" src="scripts/jHtmlArea-0.7.0.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/crpietschmann/jHtmlArea@1.0.1/dist/js/jHtmlArea.js"></script>
 ```
 
 **Step 5:** Add single line of JavaScript / jQuery code to turn the <textarea> into a jHtmlArea Editor
